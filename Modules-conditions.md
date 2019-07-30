@@ -23,7 +23,7 @@ This is an exemple install file, exposing all the possible conditions:
 			}
 		],
 		"online": true,
-                "asrArbitraryCapture": true
+                "asrArbitraryCapture": false
 	}
 }
 ```
