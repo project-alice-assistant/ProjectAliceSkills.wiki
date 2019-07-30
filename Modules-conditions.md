@@ -7,9 +7,7 @@ This is an exemple install file, exposing all the possible conditions:
 	"name": "Disco",
 	"version": 1.0,
 	"author": "ProjectAlice",
-	"maintainers": [
-		"Psycho"
-		],
+	"maintainers": ["Psycho"],
 	"desc": "Disco let's you set your Philips Hue bulbs into a disco mode",
 	"aliceMinVersion": "",
 	"requirements": [],
