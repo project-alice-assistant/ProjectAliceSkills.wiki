@@ -10,7 +10,8 @@ This is an exemple install file, exposing all the possible conditions:
 	"maintainers": ["Psycho"],
 	"desc": "Disco let's you set your Philips Hue bulbs into a disco mode",
 	"aliceMinVersion": "",
-	"requirements": [],
+	"systemRequirements": [],
+	"pipRequirements": [],
 	"conditions": {
 		"lang": [
 			"en",
