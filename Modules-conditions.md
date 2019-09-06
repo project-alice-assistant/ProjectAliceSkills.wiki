@@ -25,7 +25,7 @@ This is an exemple install file, exposing all the possible conditions:
 		],
 		"online": true,
                 "asrArbitraryCapture": true,
-                "activeManager": ["TelemetryManager"]
+                "activeManager": ["TelemetryManager"],
                 "notModule": ["Netatmo"]
 	}
 }
