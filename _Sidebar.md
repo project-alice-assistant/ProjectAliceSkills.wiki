@@ -1,5 +1,6 @@
 ### Menu
 - [Philosophy](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Philosophy)
+- [Curation](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Curation)
 - [Official slots](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Official-slots)
 - [Modules conditions](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Modules-conditions)
 - [Module __init__](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Module-__init__)
