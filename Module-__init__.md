@@ -21,7 +21,6 @@ self._AUTH_ONLY_INTENTS = {
     self._INTENT_ADD_USER: 'admin'
 }
 
-self._threads = dict()
 super().__init__(self._SUPPORTED_INTENTS, self._AUTH_ONLY_INTENTS)
 ```
 - **databaseSchema** _dict_: A dictionary containing the schema of the database tables your module uses. The database manager will take care of creating those tables if needed, but also to update them if you add columns or drop any. Exemple:
