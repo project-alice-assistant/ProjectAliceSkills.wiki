@@ -9,7 +9,7 @@ Yes, we will enforce it and won't accept Pull Requests that don't follow them! W
 - We use CAPITAL and underscores for class static vars or final vars: LIGHT_SPEED = 299792458
 - We use upper CamelCase for class names: def calculateEarthDiameter(self) vs def calculate_earth_diameter(self)
 - We use 2 line breaks around methods, before and after
-- **We strong type method variables**
+- **We strong type method variables**: def foo(self, name: str, age: int, kids: dict, stuff: list) -> Person:
 - **We strong type method returns:** -> None is not needed
 - We speak English
 - We use properties getters and setters, not getters and setters
