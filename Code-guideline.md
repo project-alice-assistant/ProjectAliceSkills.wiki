@@ -10,7 +10,7 @@ Yes, we will enforce it and won't accept Pull Requests that don't follow them! W
 - We use upper CamelCase for class names: def calculateEarthDiameter(self) vs def calculate_earth_diameter(self)
 - We use 2 line breaks around methods, before and after
 - **We strong type method variables**
-- **We strong type method returns. Return '-> None' is not needed**
+- **We strong type method returns:** Return '-> None' is not needed
 - We speak English
 - We use properties getters and setters, not getters and setters
 - We really care for anti patterns: https://docs.quantifiedcode.com/python-anti-patterns/
