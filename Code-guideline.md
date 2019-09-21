@@ -38,15 +38,17 @@ class FooBar(baz):
         super().__init__(name) # Python 3 doesn't take args for super
 
 
+    # Public method
     # Specify method arguments types and method return type
-    def fooBar(self, foo: list = None) -> list
+    def publicMethod(self, foo: list = None) -> list
         if not foo:
             foo = list()
         
         return foo + bar
 
-
+    
     # Private method
+    # Specify method arguments types and method return type
     def _privateMethod(self, foo: str = 'bar') -> str:
         return foo.title()
 
