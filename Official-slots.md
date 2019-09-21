@@ -9,3 +9,5 @@ Project Alice comes with some slots pre created for you that you don't need to c
 - `Room`: An extended list of room/place names
 - `AnswerYesNo`: A two values slot made to capture a yes or a no from the user
 - `Name`: A list of about 900 common firstnames
+- `UserAccessLevel`: The 5 official user access levels
+- `RandomWords`: A list of most common daily words (3000+ words)
