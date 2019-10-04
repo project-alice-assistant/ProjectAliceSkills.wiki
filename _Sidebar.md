@@ -11,3 +11,4 @@
 - [Intents declaration](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Intent-declaration)
 - [Managers access](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Accessing-managers-from-modules)
 - [Module events](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Module-events)
+- [Widgets](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Widgets)
