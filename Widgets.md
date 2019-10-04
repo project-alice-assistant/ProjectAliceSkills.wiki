@@ -28,6 +28,7 @@ Each module has to be uniquely named and needs its own files. Let's take an exem
          - CurrentYear.lang.json
       - templates
          - CurrentYear.html
+      - CurrentYear.py
    - DateDayTimeYear.install
    - DateDayTimeYear.py
    - README.md
