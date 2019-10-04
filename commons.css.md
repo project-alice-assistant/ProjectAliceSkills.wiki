@@ -1,0 +1,1 @@
+This file can be left empty but is meant to contains whatever shared css styling in case you have more than one widget for your module
