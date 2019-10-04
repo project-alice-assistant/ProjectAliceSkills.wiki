@@ -19,16 +19,17 @@ Each module has to be uniquely named and needs its own files. Let's take an exem
    - talks
    - **widgets**
       - css
-         - Commons.css
-         - CurrentYear.css
+         - [commons.css](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/commons.css)
+         - [CurrentYear.css](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/CurrentYear.css)
       - fonts
+      - img
       - js
-         - CurrentYear.js
+         - [CurrentYear.js](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/CurrentYear.js)
       - lang
-         - CurrentYear.lang.json
+         - [CurrentYear.lang.json](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/CurrentYear.lang.json)
       - templates
-         - CurrentYear.html
-      - CurrentYear.py
+         - [CurrentYear.html](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/CurrentYear.html)
+      - [CurrentYear.py](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/CurrentYear.py)
    - DateDayTimeYear.install
    - DateDayTimeYear.py
    - README.md
