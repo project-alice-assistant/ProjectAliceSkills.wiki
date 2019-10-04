@@ -31,3 +31,5 @@ Each module has to be uniquely named and needs its own files. Let's take an exem
    - DateDayTimeYear.install
    - DateDayTimeYear.py
    - README.md
+
+Click on the filenames to view their default content!
