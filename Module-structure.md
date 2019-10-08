@@ -8,9 +8,9 @@
       - talks
          - en.json
       - [_widgets_](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Widgets)
-      - ModuleName.install
+      - [ModuleName.install](#ModuleName.install)
       - [ModuleName.py](#ModuleName.py)
-      - README.md
+      - [README.md](#README.md)
 
 ## <a name="dialogTemplate"></a>dialogTemplate
 Dialog templates, one for each supported languages, define the intents, the utterances and the slots supported by your module. It's default content should look like
@@ -68,4 +68,62 @@ class ModuleName(Module):
 			return False
 
 		return True
+```
+
+## <a name="ModuleName.install"></a>ModuleName.install
+
+```json
+{
+	"name": "{moduleName}",
+	"version": 0.1,
+	"author": "{username}",
+	"maintainers": [],
+	"desc": "{description}",
+	"aliceMinVersion": 0.10,
+	"pipRequirements": [{pipRequirements}],
+	"systemRequirements": [{systemRequirements}],
+	"conditions": {{
+		"lang": [{langs}]
+	}}
+}
+```
+
+## <a name="README.md"></a>README.md
+```
+# {moduleName}
+
+### Download
+
+##### > WGET method
+```bash
+wget http://bit.ly/????????? -O ~/ProjectAlice/system/moduleInstallTickets/{moduleName}.install
+```
+
+##### > Alice CLI method
+```bash
+./alice add module {username} {moduleName}
+```
+
+### Description
+{description}
+
+- Version: 0.1
+- Author: {username}
+- Maintainers: N/A
+- Alice minimum version: 0.10
+- Conditions:
+{langs}
+- Pip requirements: N/A
+- System requirements: N/A
+
+### Configuration
+
+
+`foo`:
+ - type: `bar`
+ - desc: `baz`
+
+`bar`:
+ - type: `baz`
+ - desc: `bar`
 ```
