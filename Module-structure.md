@@ -37,6 +37,5 @@ Dialog templates, one for each supported languages, define the intents, the utte
             "slots": []
         }
     ]
-}```
-
-## 
+}
+```
