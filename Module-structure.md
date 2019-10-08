@@ -9,7 +9,7 @@
          - en.json
       - [_widgets_](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Widgets)
       - ModuleName.install
-      - ModuleName.py
+      - [ModuleName.py](#ModuleName.py)
       - README.md
 
 ## <a name="dialogTemplate"></a>dialogTemplate
@@ -38,4 +38,34 @@ Dialog templates, one for each supported languages, define the intents, the utte
         }
     ]
 }
+```
+
+## <a name="ModuleName.py"></a>ModuleName.py
+```python
+import json
+
+import core.base.Managers as managers
+from core.base.model.Intent import Intent
+from core.base.model.Module import Module
+from core.dialog.model.DialogSession import DialogSession
+
+
+class ModuleName(Module):
+	"""
+	Author: {username}
+	Description: {description}
+	"""
+
+	def __init__(self):
+		self._SUPPORTED_INTENTS	= [
+		]
+
+		super().__init__(self._SUPPORTED_INTENTS)
+
+
+	def onMessage(self, intent: str, session: DialogSession) -> bool:
+		if not self.filterIntent(intent, session):
+			return False
+
+		return True
 ```
