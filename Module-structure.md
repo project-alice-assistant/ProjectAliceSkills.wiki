@@ -89,20 +89,22 @@ class ModuleName(Module):
 ```
 
 ## <a name="README.md"></a>README.md
-```
+Remove backslashes!
+
+```markdown
 # {moduleName}
 
 ### Download
 
 ##### > WGET method
-```bash
+\```bash
 wget http://bit.ly/????????? -O ~/ProjectAlice/system/moduleInstallTickets/{moduleName}.install
-```
+\```
 
 ##### > Alice CLI method
-```bash
+\```bash
 ./alice add module {username} {moduleName}
-```
+\```
 
 ### Description
 {description}
