@@ -4,6 +4,7 @@
 - [Curation](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Curation)
 - [Moduler tool](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Moduler)
 - [Json Validator](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Json-Validator)
+- [Module structure](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Module-structure)
 - [Decorators](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Decorators)
 - [Official slots](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Official-slots)
 - [Modules conditions](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/wiki/Modules-conditions)
