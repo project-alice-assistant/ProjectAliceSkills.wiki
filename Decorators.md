@@ -25,35 +25,33 @@ Examples:
  An intent that requires ethernet can be defined the following ways:
 ```python
  def onMessage(self, intent: str, session: DialogSession) -> bool:
-  if not self.filterIntent(intent, session):
-   return False
+   if not self.filterIntent(intent, session):
+     return False
 
-  if intent == self._INTENT_EXAMPLE:
-   self.endDialog(sessionId=session.sessionId, text=self.exampleIntent())
-  elif intent == self._INTENT_EXAMPLE_2:
-   self.endDialog(sessionId=session.sessionId, text=self.exampleIntent2())
-  elif intent == self._INTENT_EXAMPLE_3:
-   self.exampleIntent2(session)
+   if intent == self._INTENT_EXAMPLE:
+     self.endDialog(sessionId=session.sessionId, text=self.exampleIntent())
+   elif intent == self._INTENT_EXAMPLE_2:
+     self.endDialog(sessionId=session.sessionId, text=self.exampleIntent2())
+   elif intent == self._INTENT_EXAMPLE_3:
+     self.exampleIntent2(session)
 
   return True
 
  @online
  def exampleIntent(self) -> str:
-  request = requests.get('http://api.open-notify.org')
-  return request.text
+   return requests.get('http://api.open-notify.org').text
 
  @online(text='offlineText')
  def exampleIntent2(self) -> str:
-  request = requests.get('http://api.open-notify.org')
-  return request.text
+   return requests.get('http://api.open-notify.org').text
 
  def offlineHandler(self, session: DialogSession):
-  self.endDialog(sessionId=session.sessionId, text='offlineText')
+   self.endDialog(sessionId=session.sessionId, text='offlineText')
 
  @online(text='offlineText')
  def exampleIntent2(self, session: DialogSession):
-  request = requests.get('http://api.open-notify.org')
-  self.endDialog(sessionId=session.sessionId, text=request.text)
+   request = requests.get('http://api.open-notify.org')
+   self.endDialog(sessionId=session.sessionId, text=request.text)
 ```
 
 ***If your module requires internet connectivity you can additionally mark it as online in the install file, so it can not be installed when the setting "stayCompletlyOffline" in alice config file is set to True***
