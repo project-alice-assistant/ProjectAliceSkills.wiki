@@ -1,4 +1,4 @@
-When writing a module, there are several event you can override to react when something happens in the Project Alice ecosystem. Those events always start with "on", as per exemple `onHotword` or `onStop`
+When writing a module, there are several events you can override to react when something happens in the Project Alice ecosystem. Those events always start with "on", as per exemple `onHotword` or `onStop`
 
 **!! If you override onStart you must call `super().onStart` immediately and make your override return `return self._SUPPORTED_INTENTS` !!**
 
