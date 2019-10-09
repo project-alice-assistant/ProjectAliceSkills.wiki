@@ -10,11 +10,11 @@ online(text: str = '', offlineHandler: Callable = None)
 This decorator can be used (with or or without parameters) to define
 a function that requires ethernet. In the Default mode without arguments shown
 in the example it will either execute whats in the function or when alice is
-offline return a random offline answer. Using the parameters:
+offline return a random offline answer. Using the parameter text:
 ```python
  @online(text=<myText>)
 ```
-a own text can be used when being offline aswell and using the parameters:
+a own text can be used when being offline aswell and using the parameter offlineHandler:
 ```python
  @online(offlineHandler=<myFunc>)
 ```
