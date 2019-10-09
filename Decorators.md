@@ -22,7 +22,7 @@ a own offline handler can be called, which is especially helpful when the intent
 use endDialog, continueDialog ... inside the decorated function -> does not return the text
 
 Examples:
- An intent that requires ethernet can be defined the following way:
+ An intent that requires ethernet can be defined the following ways:
 ```python
  def onMessage(self, intent: str, session: DialogSession) -> bool:
   if not self.filterIntent(intent, session):
