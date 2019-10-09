@@ -27,6 +27,7 @@ Examples:
  def onMessage(self, intent: str, session: DialogSession) -> bool:
   if not self.filterIntent(intent, session):
    return False
+
   if intent == self._INTENT_EXAMPLE:
    self.endDialog(sessionId=session.sessionId, text=self.exampleIntent())
   elif intent == self._INTENT_EXAMPLE_2:
