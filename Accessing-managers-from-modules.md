@@ -1,4 +1,4 @@
-Modules can access Project Alice managers pretty simply. All the managers have an helper function so instead of using per exemple
+Modules can access Project Alice managers pretty simply. All the managers have a helper function so instead of using per exemple
 
 ```python
 from core.base.SuperManager import SuperManager
