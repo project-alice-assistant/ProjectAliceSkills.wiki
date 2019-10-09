@@ -11,6 +11,6 @@ Simply because we will spend some time to ensure your submission:
 - Isn't a duplicate of an existing module
 - Complies with copyright rules
 
-We will answer you, in case of any problems, to clarify the situation and make it evolve towards the release of your module. We your module is released it will be available to every users so make sure to keep it up to date and bug free. We will deactivate any module that's not working or raises problems user side. Once released, you share your code with the world and we cannot guarantee you any copyright but the one we use, GPLv3. Your module will get its official ticket link when it becomes available.
+We will answer you, in case of any problems, to clarify the situation and make it evolve towards the release of your module. When your module is released it will be available to every users so make sure to keep it up to date and bug free. We will deactivate any module that's not working or raises problems user side. Once released, you share your code with the world and we cannot guarantee you any copyright but the one we use, GPLv3. Your module will get its official ticket link when it becomes available.
 
 Thank you for your contribution to Project Alice modules
