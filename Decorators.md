@@ -1,9 +1,9 @@
 We do create our decorators and more will be added with time. These decorators are avaible by importing core.commons.commons
 
-### @deprecated
+## @deprecated
 Marks a method as deprecated, automatically printing a warning if it is being used. Deprecation means the method used might disappear in a new coming version of Alice
 
-### @online
+## @online
 ```python
 online(text: str = '', offlineHandler: Callable = None)
 ```
