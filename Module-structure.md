@@ -63,11 +63,8 @@ class ModuleName(Module):
 		super().__init__(self._SUPPORTED_INTENTS)
 
 
-	def onMessage(self, intent: str, session: DialogSession) -> bool:
-		if not self.filterIntent(intent, session):
-			return False
-
-		return True
+	def onMessage(self, intent: str, session: DialogSession):
+		return
 ```
 
 ## <a name="ModuleName.install"></a>ModuleName.install
