@@ -76,7 +76,7 @@ When the module catches the 'AnswerYesOrNo' intent it triggers the modules's "on
 
 ```python
 self._INTENTS = [
-    (self._INTENT_ANSWER_YES_OR_NO, onAnsweringYesOrNo)
+    (self._INTENT_ANSWER_YES_OR_NO, self.onAnsweringYesOrNo)
 ]
 ```
 
@@ -90,10 +90,10 @@ self._INTENTS = [
 ]
 
 self._ANSWER_YES_OR_NO.dialogMapping = {
-    'confirmingUserDeletion': onUserDeleteConfirmed,
-    'confirmingReboot: onRebootConfirmed,
-    'confirmingMainDoorOpening': onDoorOpenConfirmed,
-    'confirmingUsername': onUsernameConfirmed
+    'confirmingUserDeletion': self.onUserDeleteConfirmed,
+    'confirmingReboot: self.onRebootConfirmed,
+    'confirmingMainDoorOpening': self.onDoorOpenConfirmed,
+    'confirmingUsername': self.onUsernameConfirmed
 }
 ```
 
@@ -105,10 +105,10 @@ self._INTENTS = [
 ]
 
 self._ANSWER_YES_OR_NO.dialogMapping = {
-    'confirmingUserDeletion': onUserDeleteConfirmed,
-    'confirmingReboot: onRebootConfirmed,
-    'confirmingMainDoorOpening': onDoorOpenConfirmed,
-    'confirmingUsername': onUsernameConfirmed
+    'confirmingUserDeletion': self.onUserDeleteConfirmed,
+    'confirmingReboot: self.onRebootConfirmed,
+    'confirmingMainDoorOpening': self.onDoorOpenConfirmed,
+    'confirmingUsername': self.onUsernameConfirmed
 }
 ```
 Same as above, but if no state is met, it will call `onAnswerYesOrNo`
