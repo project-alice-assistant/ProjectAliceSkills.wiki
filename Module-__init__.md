@@ -37,3 +37,78 @@ class Ifttt(Module):
         self._SUPPORTED_INTENTS	= []
         super().__init__(self._SUPPORTED_INTENTS, self.DATABASE)
 ```
+
+We also made it easy to map intents to functions directly! And even map them to different functions under different states! This is a bit more advanced stuff, but really help maintaining a readable code.
+
+Let's take a dialog as exemple, like asking the user for its name and confirming we understood it correctly. The dialog logic would be:
+
+1. Do you know me?
+   - Yep, You're Psycho! (Stops here)
+   - Nope, sorry. What's your name? (Continue to 2.)
+2. I'm Psycho
+3. Did I understand correctly? You said your name is Psycho?
+   - Yes
+      - Cool, nice to meet you Psycho, I'm Alice!
+   - No
+      - Ok, sorry, what's your name then? (Answer goes back to 3.)
+
+Let's see what we have here. We have the intent, the user asking "Do you know me?". A first answer by Alice in the dialog where either she knows you or doesn't. The user responding with his name, a second intent followed by Alice asking a confirmation for the name to which the user answers with a third intent, a YesOrNo intent.
+
+So, now we could write all this in onMessage. For a small module, why not. AliceCore modules was over 800 lines before we me the intent mapping. It's now still pretty long, but subdividing onMessage into functions really helped! This is how to map intents to functions. You will modify the way you write self._SUPPORTED_INTENTS.
+
+Declaring the intent as class variable as usual:
+
+```python
+_INTENT_ANSWER_YES_OR_NO = Intent('AnswerYesOrNo', isProtected=True)
+```
+
+1. Simple declaring an intent, without linked function or condition:
+```python
+self._SUPPORTED_INTENTS = [
+    self._INTENT_ANSWER_YES_OR_NO
+]
+```
+When the module catches the 'AnswerYesOrNo' intent it triggers the modules's "onMessage"
+
+2. Simply linking an intent to a fonction, without any condition:
+
+```python
+self._INTENTS = [
+    (self._INTENT_ANSWER_YES_OR_NO, onAnsweringYesOrNo)
+]
+```
+
+When the module catches the 'AnswerYesOrNo' it triggers the modules's "onAnsweringYesOrNo" function automagically, passing `intent: Intent` and `session: DialogSession` as parameters
+
+3. Add a mapping to an intent
+
+```python
+self._INTENTS = [
+    self._INTENT_ANSWER_YES_OR_NO
+]
+
+self._ANSWER_YES_OR_NO = {
+    'confirmingUserDeletion': onUserDeleteConfirmed,
+    'confirmingReboot: onRebootConfirmed,
+    'confirmingMainDoorOpening': onDoorOpenConfirmed
+}
+```
+
+When the module catches the 'AnswerYesOrNo' it first checks the dialog state to decide what function to call. If the dialog state is `confirmingUserDeletion`it will call `onUserDeleteConfirmed`, if the state is `confirmingReboot` it will trigger `onRebootConfirmed`, etc etc, passing `intent: Intent` and `session: DialogSession` as parameters. Of course you can mix the direct mapping with conditional mapping!
+
+```python
+self._INTENTS = [
+    (self._INTENT_ANSWER_YES_OR_NO, onAnswerYesOrNo)
+]
+
+self._ANSWER_YES_OR_NO = {
+    'confirmingUserDeletion': onUserDeleteConfirmed,
+    'confirmingReboot: onRebootConfirmed,
+    'confirmingMainDoorOpening': onDoorOpenConfirmed
+}
+```
+Same as above, but if no state is met, it will call `onAnswerYesOrNo`
+
+4. How to set a dialog state? Well, the MqttManager `ask` and `continueDialog` accept the parameter `currentDialogState: str` that will set the dialogState for you. Cases where the answer is not understand are handled by keeping the state ensuring a correct dialog flow.
+
+5. You might want to check the [AliceCore module](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/blob/alpha3/PublishedModules/ProjectAlice/AliceCore/AliceCore.py) to see some implemented code for this advanced part
