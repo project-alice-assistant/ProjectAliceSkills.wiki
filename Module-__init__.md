@@ -40,9 +40,9 @@ class Ifttt(Module):
 
 -----------------------
 
-We also made it easy to map intents to functions directly! And even map them to different functions under different states! This is a bit more advanced stuff, but really help maintaining a readable code.
+We also made it easy to map intents to functions directly! And even map them to different functions under different states! This is a bit more advanced stuff but really helps maintaining a readable code.
 
-Let's take a dialog as exemple, like asking the user for its name and confirming we understood it correctly. The dialog logic would be:
+Let's take a dialog as exemple, like asking the user for his name and confirming we understood it correctly. The dialog logic would be:
 
 1. Do you know me?
    - Yep, You're Psycho! (Stops here)
@@ -64,7 +64,7 @@ Declaring the intent as class variable as usual:
 _INTENT_ANSWER_YES_OR_NO = Intent('AnswerYesOrNo', isProtected=True)
 ```
 
-1. Simple declaring an intent, without linked function or condition:
+1. Simply declaring an intent, without linked function or condition:
 ```python
 self._SUPPORTED_INTENTS = [
     self._INTENT_ANSWER_YES_OR_NO
@@ -92,7 +92,8 @@ self._INTENTS = [
 self._ANSWER_YES_OR_NO = {
     'confirmingUserDeletion': onUserDeleteConfirmed,
     'confirmingReboot: onRebootConfirmed,
-    'confirmingMainDoorOpening': onDoorOpenConfirmed
+    'confirmingMainDoorOpening': onDoorOpenConfirmed,
+    'confirmingUsername': onUsernameConfirmed
 }
 ```
 
@@ -106,7 +107,8 @@ self._INTENTS = [
 self._ANSWER_YES_OR_NO = {
     'confirmingUserDeletion': onUserDeleteConfirmed,
     'confirmingReboot: onRebootConfirmed,
-    'confirmingMainDoorOpening': onDoorOpenConfirmed
+    'confirmingMainDoorOpening': onDoorOpenConfirmed,
+    'confirmingUsername': onUsernameConfirmed
 }
 ```
 Same as above, but if no state is met, it will call `onAnswerYesOrNo`
