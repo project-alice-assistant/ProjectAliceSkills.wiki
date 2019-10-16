@@ -89,7 +89,7 @@ self._INTENTS = [
     self._INTENT_ANSWER_YES_OR_NO
 ]
 
-self._ANSWER_YES_OR_NO = {
+self._ANSWER_YES_OR_NO.dialogMapping = {
     'confirmingUserDeletion': onUserDeleteConfirmed,
     'confirmingReboot: onRebootConfirmed,
     'confirmingMainDoorOpening': onDoorOpenConfirmed,
@@ -104,7 +104,7 @@ self._INTENTS = [
     (self._INTENT_ANSWER_YES_OR_NO, onAnswerYesOrNo)
 ]
 
-self._ANSWER_YES_OR_NO = {
+self._ANSWER_YES_OR_NO.dialogMapping = {
     'confirmingUserDeletion': onUserDeleteConfirmed,
     'confirmingReboot: onRebootConfirmed,
     'confirmingMainDoorOpening': onDoorOpenConfirmed,
