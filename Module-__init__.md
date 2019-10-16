@@ -18,7 +18,7 @@ You can add two parameters to this super init call:
 - **authOnlyIntents** _dict_[intent: Intent, level: str]: A dictionary of intents that are only for authenticated users. Exemple:
 ```python
 self._AUTH_ONLY_INTENTS = {
-    self._INTENT_ADD_USER: 'admin'
+    self._INTENT_ADD_USER: AccessLevel.ADMIN
 }
 
 super().__init__(self._SUPPORTED_INTENTS, self._AUTH_ONLY_INTENTS)
