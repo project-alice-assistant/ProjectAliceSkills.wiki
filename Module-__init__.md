@@ -38,6 +38,8 @@ class Ifttt(Module):
         super().__init__(self._SUPPORTED_INTENTS, self.DATABASE)
 ```
 
+-----------------------
+
 We also made it easy to map intents to functions directly! And even map them to different functions under different states! This is a bit more advanced stuff, but really help maintaining a readable code.
 
 Let's take a dialog as exemple, like asking the user for its name and confirming we understood it correctly. The dialog logic would be:
