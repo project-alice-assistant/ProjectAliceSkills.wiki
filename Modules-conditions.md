@@ -12,6 +12,7 @@ This is an exemple install file, exposing all the possible conditions:
 	"aliceMinVersion": 0.1,
 	"systemRequirements": [],
 	"pipRequirements": [],
+	"script": "postInstall.sh",
 	"conditions": {
 		"lang": [
 			"en",
