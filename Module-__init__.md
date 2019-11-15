@@ -115,4 +115,4 @@ Same as above, but if no state is met, it will call `onAnswerYesOrNo`
 
 4. How to set a dialog state? Well, the MqttManager `ask` and `continueDialog` accept the parameter `currentDialogState: str` that will set the dialogState for you. Cases where the answer is not understand are handled by keeping the state ensuring a correct dialog flow.
 
-5. You might want to check the [AliceCore module](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/blob/alpha3/PublishedModules/ProjectAlice/AliceCore/AliceCore.py) to see some implemented code for this advanced part
+5. You might want to check the [AliceCore module](https://github.com/project-alice-powered-by-snips/ProjectAliceModules/blob/master/PublishedModules/ProjectAlice/AliceCore/AliceCore.py) to see some implemented code for this advanced part
